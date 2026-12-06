@@ -213,7 +213,9 @@ busybox dd if=<a5备份文件> bs=512 skip=1 | busybox sha256sum
 
 ## 致谢
 
-解锁思路源自 dino2048 的 ZV-E10 5GHz 解锁（GitHub 仓库 `ZV-E10-5GHz-WiFi-Unlock`）；连接工具为 ma1co 的 Sony-PMCA-RE。
+解锁思路源自 dino2048 的 [ZV-E10 5GHz 解锁](https://github.com/dino2048/ZV-E10-5GHz-WiFi-Unlock)；连接工具为 ma1co 的 Sony-PMCA-RE。
+
+本笔记的资料分析与文档整理由 AI 工具辅助完成；实机操作与全部验证由本人执行。
 
 同期，MaxDYF 也公开了同类方案（[ZV1-Custom](https://github.com/MaxDYF/ZV1-Custom)），两边得出的核心参数一致；本文为作者独立完成的实机复现记录，可与之互相参照。
 
