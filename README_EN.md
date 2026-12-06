@@ -213,7 +213,9 @@ Untested scope & caveats: Joining a home 5 GHz router as a STA client was not te
 
 ## Acknowledgements
 
-The unlock method is based on dino2048's ZV-E10 5 GHz unlock (`ZV-E10-5GHz-WiFi-Unlock` on GitHub); the connection tool is ma1co's Sony-PMCA-RE.
+The unlock method is based on dino2048's [ZV-E10 5 GHz unlock](https://github.com/dino2048/ZV-E10-5GHz-WiFi-Unlock); the connection tool is ma1co's Sony-PMCA-RE.
+
+The research analysis and documentation for these notes were prepared with AI assistance; all on-device operations and verification were performed by the author.
 
 In the same period, MaxDYF also published a similar solution ([ZV1-Custom](https://github.com/MaxDYF/ZV1-Custom)), and both sides arrived at the same core parameters; this document is the author's independently completed real-hardware reproduction record and can be cross-referenced with it.
 
