@@ -221,6 +221,13 @@ Untested scope & caveats: Joining a home 5 GHz router as a STA client was not te
   - **Do not blindly attempt factory BIS self-baking (writing an `"invl"` header) on real hardware**: ZV-1 has no verified hardware unbrick fallback for this yet—do not try it without thorough prior verification.
 - **Daily mitigation tips**: When not transferring photos, turn off the FTP transfer function and Bluetooth power-off connection in the camera menu to extend the LPDDR self-refresh retention window and reduce Wi-Fi scan delay on cold boot.
 
+## Related Projects
+
+Other verified unlocks coexisting on the same Sony ZV-1 (China-market, firmware 2.01):
+
+- [zv1-minss-ftp-unlock-notes](https://github.com/Shangjin-Xiao/zv1-minss-ftp-unlock-notes) — ISO AUTO Minimum Shutter Speed (Min SS) & FTP transfer unlock notes
+- [zv1-superior-auto-unlock-notes](https://github.com/Shangjin-Xiao/zv1-superior-auto-unlock-notes) — Superior Auto coexistence unlock notes
+
 ## Acknowledgements
 
 The unlock method is based on dino2048's [ZV-E10 5 GHz unlock](https://github.com/dino2048/ZV-E10-5GHz-WiFi-Unlock); the connection tool is ma1co's Sony-PMCA-RE.

@@ -221,6 +221,13 @@ busybox dd if=<a5备份文件> bs=512 skip=1 | busybox sha256sum
   - **切勿在实机盲目尝试工厂 BIS 自烘焙（写 `"invl"` 头）**：在 ZV-1 上尚未验证硬件救砖兜底，未经充分验证前请勿尝试。
 - **日常缓解建议**：不用传图时关闭菜单里的「FTP 传输功能」与「蓝牙关机连接」，可延长内存自刷新保活窗口并减少冷启 Wi-Fi 扫描延迟。
 
+## 相关项目
+
+本机（国行 Sony ZV-1 固件 2.01）同一台机身已验证共存的其他逆向笔记：
+
+- [zv1-minss-ftp-unlock-notes](https://github.com/Shangjin-Xiao/zv1-minss-ftp-unlock-notes) — ISO AUTO 最小快门速度（Min SS）与 FTP 传输解锁记录
+- [zv1-superior-auto-unlock-notes](https://github.com/Shangjin-Xiao/zv1-superior-auto-unlock-notes) — 增强自动（Superior Auto）共存解锁记录
+
 ## 致谢
 
 解锁思路源自 dino2048 的 [ZV-E10 5GHz 解锁](https://github.com/dino2048/ZV-E10-5GHz-WiFi-Unlock)；连接工具为 ma1co 的 Sony-PMCA-RE。
